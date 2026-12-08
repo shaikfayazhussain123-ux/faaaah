@@ -1,0 +1,88 @@
+<html>
+    <head>
+        
+        <title>form</title>
+        <style>
+            body{
+                background-color:white;
+            }
+            h1{
+                font-style: italic;
+                color: green;
+                font-size: large;
+                font-weight: 500;
+            }
+            form{
+                width: 500px;
+                border: 2px solid blue;
+            }
+            label{
+                color:black;
+                font-size: 30px;
+            }
+            input{
+                width: 90%;
+                height: 30;
+                font-size: 15px;
+            }
+            input[type="radio"]{
+                width:90% ;
+                height: 30;
+                font-size: 15px;
+            }
+            input[type="Button"]{
+                background-color: green;
+                height: 30;
+                width: auto;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Student details</h1>
+        <form action="">
+            <label for="Student Name">Student Name</label>
+            <input type="text" name="Student Name" id="3">
+            <br>
+            <label for="Pin number">Pin Number</label>
+            <input type="text" name="Pin Number" id="4">
+            <br>
+            <label for="gmail">Gmail</label>
+            <input type="text" name="Gmail" id="5">
+            <br>
+            <label for="Gender">Gender</label>
+            <input type="radio" name="Gender" id="Male" value="Male">
+            <label for="Male">Male</label>
+            <input type="radio" name="Gender" id="Female" value="Female">
+            <label for="Female">Female</label>
+            <br>
+            <label for="Collage Name">Collage Name</label>
+            <select name="Collage Name" id="5">
+                <option value="Select">Select</option>
+                <option value="G.pullaiah Collage">G.pullaiah Collage</option>
+                <option value="KV Subba Reddy Collage">KV Subba Reddy Collage</option>
+                <option value="G.Pulla Reddy Collage">G.pullla Reddy Collage</option>
+            </select>
+            <br>
+            <label for="Branch">Branch</label>
+            <select name="Branch" id="4">
+            <option value="Select">Select</option>
+            <option value="Computer Science Engineering">Computer Science Engineering</option>
+            <option value="Civil Engineering">Civil Engineering</option>
+            <option value="Mechanical Engineering">Mechanical Engineering</option>
+            <option value="Electrical and Eltronics Engineering">Electrical and Electronics Engineering</option>
+            <option value="Electrical communication Engineering">Electrical communication Engineering</option>
+            </select>
+            <br>
+            <label for="languages">languages</label>
+            <input type="checkbox" name="languages" id="7">
+            <label for="HTML">HTML</label>
+            <input type="checkbox" name="languages" id="8">
+            <label for="CSS">CSS</label>
+            <input type="checkbox" name="languages" id="9">
+            <label for="java script">java script</label>
+            <br>
+            <button value="submit">Send</button>
+            <button value="Submit">Cancel</button>
+        </form>
+    </body>
+</html>
